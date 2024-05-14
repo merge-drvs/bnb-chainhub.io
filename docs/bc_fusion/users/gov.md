@@ -6,13 +6,13 @@ covers the process of delegating voting power, creating proposals, voting on pro
 
 BNB Chain DAOs are created on Tally both for the mainnet and testnet.
 
-* Testnet: https://www.tally.xyz/gov/bnb-chain-testnet
-* Mainnet: https://www.tally.xyz/gov/bnb-chain
+* Testnet: [https://www.tally.xyz/gov/bnb-chain-testnet](https://www.tally.xyz/gov/bnb-chain-testnet)
+* Mainnet: [https://www.tally.xyz/gov/bnb-chain](https://www.tally.xyz/gov/bnb-chain)
 
 ## Parameters
 
 There are several parameters which will affect the governance process on the BSC.
-Especilly, the governance process on the BSC only enabled after enough voting power is migrated from the Beacon Chain
+Especially, the governance process on the BSC only enabled after enough voting power is migrated from the Beacon Chain
 to the BSC (i.e., the `startGovThreshold` parameter).
 
 | Parameter               | Description                                                                      | Mainnet Value | Testnet Value |
